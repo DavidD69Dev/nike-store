@@ -21,7 +21,9 @@ const Navbar2 = () => {
       <div className='container-center flex justify-between items-center'>
         {/* logo section */}
         <div>
+          <Link to='/' >
           <img src={Logo} alt="" className='max-w-[100px]' />
+          </Link>
         </div>
         {/* menu section */}
         <div className='hidden md:block'>

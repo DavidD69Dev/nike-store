@@ -9,6 +9,7 @@ import { UpdateFollower } from "react-mouse-follower"
 import Navbar2 from "./components/Navbar2"
 import ProductList from "./components/ProductList"
 import SingleProduct from "./components/SingleProduct"
+import About from "./pages/About"
 
 const router = createBrowserRouter([
   {
@@ -30,6 +31,10 @@ const router = createBrowserRouter([
   {
     path:'/contact',
     element: <><Navbar2/><Contact/><Footer/></>
+  },
+  {
+    path:'/about',
+    element: <><Navbar2/><About/><Footer/></>
   },
   {
     path: "/products/:productId",

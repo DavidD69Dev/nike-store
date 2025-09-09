@@ -12,11 +12,10 @@ const Footer = () => {
         </div>
         <div>
           <h2 className='text-xl font-bold text-white mb-4'>Quick Links</h2>
-          <ul className='space-y-2'>
-            <li className='hover:text-white'>Home</li>
-            <li className='hover:text-white'>Shop</li>
-            <li className='hover:text-white'>About</li>
-            <li className='hover:text-white'>Contact</li>
+          <ul className='space-y-2 flex flex-col'>
+            <a href='/' className='hover:text-white'>Home</a>
+            <a href='/about' className='hover:text-white'>About</a>
+            <a href='/contact' className='hover:text-white'>Contact</a>
           </ul>
         </div>
         <div>
