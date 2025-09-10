@@ -8,6 +8,12 @@ import ResponsiveMenu from './ResponsiveMenu';
 import { UpdateFollower } from 'react-mouse-follower';
 import { NavbarMenu } from './Navbar';
 import { ShopContext } from '../context/ShopContext';
+import {
+  SignedIn,
+  SignedOut,
+  SignInButton,
+  UserButton,
+} from "@clerk/clerk-react";
 
 const Navbar2 = () => {
   const [showMenu, setShowMenu] = useState(false)
@@ -68,9 +74,12 @@ const Navbar2 = () => {
                 mixBlendMode: "difference"
               }}
             >
-              <button className='text-xl ps-8'>
-                <FaRegUser />
-              </button>
+              <SignedOut>
+                    <SignInButton className="font-semibold -translate-y-1"/>
+                  </SignedOut>
+                  <SignedIn>
+                    <UserButton />
+                  </SignedIn>
             </UpdateFollower>
 
           </ul>

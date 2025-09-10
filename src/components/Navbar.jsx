@@ -6,6 +6,12 @@ import { FaRegUser } from "react-icons/fa";
 import { HiMenuAlt1, HiMenuAlt3 } from "react-icons/hi";
 import ResponsiveMenu from "./ResponsiveMenu";
 import { UpdateFollower } from "react-mouse-follower";
+import {
+  SignedIn,
+  SignedOut,
+  SignInButton,
+  UserButton,
+} from "@clerk/clerk-react";
 
 export const NavbarMenu = [
   {
@@ -79,13 +85,18 @@ const Navbar = () => {
               }}
             >
               <Link to="/cart">
-                <button className="text-xl ps-14">
+                <button className="text-xl ps-14 cursor-pointer p-6">
                   <ShoppingCart />
                 </button>
               </Link>
-              <button className="text-xl ps-8">
-                <FaRegUser />
-              </button>
+                  <SignedOut>
+                    <SignInButton  className="font-semibold -translate-y-2"/>
+                    <span className=" text-white px-3 py-1 rounded-md cursor-pointer">
+                    </span>
+                  </SignedOut>
+                  <SignedIn>
+                    <UserButton />
+                  </SignedIn>
             </UpdateFollower>
           </ul>
         </div>
@@ -107,8 +118,7 @@ const Navbar = () => {
             />
           )}
         </div>
-        <div>
-    </div>
+        <div></div>
         <ResponsiveMenu showMenu={showMenu} setShowMenu={setShowMenu} />
       </div>
     </div>
